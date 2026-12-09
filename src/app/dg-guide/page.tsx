@@ -212,14 +212,12 @@ export default function DGGuidePage() {
             Shipping a DG product? Talk to us before you do anything else.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="https://wa.me/918179688632?text=Hi, I need to ship a Dangerous Good from India. Product:"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-[#25D366] text-white font-semibold px-8 py-3.5 rounded-full hover:bg-[#128C7E] transition-colors inline-flex items-center gap-2"
+            <Link
+              href="/contact"
+              className="bg-[#185FA5] text-white font-semibold px-8 py-3.5 rounded-full hover:bg-[#14508a] transition-colors inline-flex items-center gap-2"
             >
-              📱 WhatsApp us about DG shipping
-            </a>
+              Ask about DG shipping
+            </Link>
             <Link
               href="/hsn-checker"
               className="border-2 border-[#185FA5] text-[#185FA5] font-semibold px-8 py-3.5 rounded-full hover:bg-[#185FA5] hover:text-white transition-colors"

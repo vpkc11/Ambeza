@@ -278,7 +278,7 @@ export default function HSNCheckerPage() {
           {filtered.length === 0 && (
             <div className="text-center py-12 text-[#475569]">
               <p className="text-lg font-semibold mb-2">No results found</p>
-              <p className="text-sm">Try a different search term or category. You can also WhatsApp us with your HSN code for a direct answer.</p>
+              <p className="text-sm">Try a different search term or category.</p>
             </div>
           )}
 
@@ -377,19 +377,17 @@ export default function HSNCheckerPage() {
         {/* CTA */}
         <div className="mt-10 bg-[#185FA5]/5 border border-[#185FA5]/20 rounded-2xl p-7 text-center">
           <p className="text-[#0A1628] font-semibold mb-2">
-            Not sure about your product? We will tell you in 2 hours.
+            Not sure which requirements apply to your product?
           </p>
           <p className="text-sm text-[#475569] mb-4">
-            Send us your HSN code on WhatsApp. Our team will tell you exactly what documents you need and if there are any restrictions.
+            Include your HSN code when you contact us. Our team will tell you exactly what documents you need and if there are any restrictions.
           </p>
-          <a
-            href="https://wa.me/918179688632?text=Hi, I need help with HSN code document requirements. My HSN is:"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-[#25D366] text-white font-semibold px-7 py-3 rounded-full hover:bg-[#128C7E] transition-colors"
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 bg-[#185FA5] text-white font-semibold px-7 py-3 rounded-full hover:bg-[#14508a] transition-colors"
           >
-            📱 WhatsApp us your HSN code
-          </a>
+            Ask about your HSN code
+          </Link>
         </div>
       </SectionWrapper>
     </>

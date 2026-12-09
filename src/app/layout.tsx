@@ -3,7 +3,6 @@ import { Inter, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import WhatsAppFloat from "@/components/WhatsAppFloat";
 import { Toaster } from "@/components/ui/sonner";
 
 const inter = Inter({
@@ -53,7 +52,6 @@ const organizationSchema = {
       url: "https://ambeza.com",
       logo: "https://ambeza.com/logo.png",
       description: "End-to-end export logistics from India to 150+ countries. Air freight, ocean freight, customs clearance, CHA services, all paperwork — one company.",
-      telephone: "+918179688632",
       foundingDate: "2019",
       areaServed: "Worldwide",
       serviceType: ["Air Freight", "Ocean Freight", "Customs Clearance", "Export Logistics", "CHA Services"],
@@ -63,7 +61,6 @@ const organizationSchema = {
       "@id": "https://ambeza.com/#localbusiness",
       name: "Ambeza",
       url: "https://ambeza.com",
-      telephone: "+918179688632",
       description: "Licensed freight forwarder and CHA for export logistics from India.",
       address: {
         "@type": "PostalAddress",
@@ -106,7 +103,6 @@ export default function RootLayout({
         <Navbar />
         <main className="w-full max-w-full flex-1 overflow-x-hidden">{children}</main>
         <Footer />
-        <WhatsAppFloat />
         <Toaster position="top-right" />
       </body>
     </html>

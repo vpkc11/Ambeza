@@ -13,7 +13,7 @@ const steps = [
   {
     num: "01",
     title: "You share shipment details",
-    subtitle: "A 10-minute call or WhatsApp is all it takes",
+    subtitle: "Start with the online quote form",
     youDo: "Tell us: product name and type, approximate weight/volume, destination country, required timeline.",
     weDo: "Review cargo type, check if the product has export restrictions (DGFT list), check if it is a Dangerous Good (DG), and prepare a quote.",
     time: "Same day",

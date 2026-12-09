@@ -11,7 +11,7 @@ interface QuoteFormData {
   product: string;
   destination: string;
   shipDate: string;
-  whatsapp: string;
+  phone: string;
 }
 
 interface QuoteFormProps {
@@ -41,7 +41,7 @@ export default function QuoteForm({ compact = false }: QuoteFormProps) {
     setLoading(false);
     reset();
     toast.success("Quote request received!", {
-      description: "We will call you back within 24 hours. You can also WhatsApp us for faster response.",
+      description: "We will call you back within 24 hours.",
     });
     console.log("Form data:", data);
   };
@@ -56,8 +56,8 @@ export default function QuoteForm({ compact = false }: QuoteFormProps) {
             className="w-full px-4 py-3 rounded-xl border border-[#E2E8F0] text-sm focus:outline-none focus:ring-2 focus:ring-[#185FA5]"
           />
           <input
-            {...register("whatsapp", { required: true })}
-            placeholder="WhatsApp / Phone *"
+            {...register("phone", { required: true })}
+            placeholder="Phone number *"
             className="w-full px-4 py-3 rounded-xl border border-[#E2E8F0] text-sm focus:outline-none focus:ring-2 focus:ring-[#185FA5]"
           />
         </div>
@@ -153,14 +153,14 @@ export default function QuoteForm({ compact = false }: QuoteFormProps) {
 
       <div>
         <label className="block text-sm font-medium text-[#0F172A] mb-1">
-          WhatsApp / Phone *
+          Phone number *
         </label>
         <input
-          {...register("whatsapp", { required: "WhatsApp number is required" })}
-          placeholder="+91 98765 43210"
+          {...register("phone", { required: "Phone number is required" })}
+          placeholder="Your phone number"
           className="w-full px-4 py-3 rounded-xl border border-[#E2E8F0] text-sm focus:outline-none focus:ring-2 focus:ring-[#185FA5]"
         />
-        {errors.whatsapp && <p className="text-red-500 text-xs mt-1">{errors.whatsapp.message}</p>}
+        {errors.phone && <p className="text-red-500 text-xs mt-1">{errors.phone.message}</p>}
       </div>
 
       <button

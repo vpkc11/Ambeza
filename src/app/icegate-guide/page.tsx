@@ -419,15 +419,13 @@ export default function IcegateGuidePage() {
                   </li>
                 ))}
               </ul>
-              <a
-                href="https://wa.me/918179688632?text=Hi, I need help with ICEGATE and AD Code registration"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 bg-[#25D366] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#20bf5b] transition-colors"
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-2 bg-[#185FA5] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#14508a] transition-colors"
               >
-                WhatsApp us now
+                Ask about ICEGATE registration
                 <ArrowRight className="h-5 w-5" />
-              </a>
+              </Link>
             </div>
             <div className="bg-white rounded-2xl p-6">
               <h3 className="text-[#0A1628] font-bold text-xl mb-4">Get a free export quote</h3>

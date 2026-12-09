@@ -222,14 +222,12 @@ export default function Navbar() {
     <>
       {/* Top bar */}
       <div className="bg-[#185FA5] text-white text-xs py-1.5 text-center">
-        <a
-          href="https://wa.me/918179688632?text=Hi, I want to enquire about export shipping"
+        <Link
+          href="/contact"
           className="block px-3 leading-relaxed hover:underline"
-          target="_blank"
-          rel="noopener noreferrer"
         >
-          📞 WhatsApp us for a free quote — we reply within 2 hours
-        </a>
+          Request a free quote
+        </Link>
       </div>
 
       {/* Main navbar */}
